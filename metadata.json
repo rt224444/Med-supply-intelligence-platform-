@@ -1,0 +1,6 @@
+{
+  "name": "MedAxis — Medicine Supply Intelligence",
+  "description": "AI-powered hospital medicine supply intelligence platform for predictive stockout prevention, expiry mitigation, and multi-facility redistribution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
